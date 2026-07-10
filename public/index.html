@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PathNova | Career Registration Platform</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<!--========  Header ======== -->
+    <header>
+        <div class="container nav">
+            <div class="logo">
+                <i class="fa-solid fa-compass"></i>
+                <span>PathNova</span>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#register">Registration</a></li>
+                    <li><a href="#candidates">Candidates</a></li>
+                    <li><a href="#database">Database</a></li>
+                    <li><a href="#api">REST API</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- Server Status Indicator -->
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Server Status</span>
+            </div>
+        </div>
+    </header>
+<!--======== Hero Section ========= -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-tag">Career Registration Platform</span>
+                <h1>Launch Your Tech Career With Confidence</h1>
+                <p>
+                    PathNova helps aspiring learners register their career interests,
+                    explore modern technology pathways and experience a complete
+                    frontend-backend workflow powered by Express.js REST APIs.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#register" class="btn">Register Now</a>
+                    <a href="#about" class="btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="hero.jpg" alt="Students collaborating in modern workspace">
+            </div>
+        </div>
+    </section>
+<!--======== About Section ========= -->
+    <section id="about" class="about">
+        <div class="container about-wrapper">
+            <div class="about-image">
+                <img src="about.jpg" alt="Students discussing career opportunities">
+            </div>
+            <div class="about-content">
+                <span class="section-tag">About</span>
+                <h2>A Complete Career Registration Platform With Backend Integration</h2>
+                <p>
+                    PathNova was developed to demonstrate how a responsive
+                    frontend can communicate with an Express.js backend.
+                    Students can register their career interests while the
+                    server validates and manages submitted data through REST APIs.
+                </p>
+                <div class="about-list">
+                    <div><i class="fa-solid fa-circle-check"></i> Express.js REST APIs</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Responsive User Interface</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Form Validation</div>
+                    <div><i class="fa-solid fa-circle-check"></i> Candidate Management</div>
+                </div>
+                <a href="#register" class="btn">Start Registration</a>
+            </div>
+        </div>
+    </section>
+<!--======== Why Choose PathNova ========= -->
+    <section id="why" class="why-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Why Choose PathNova</span>
+                <h2>Everything You Need To Start Your Tech Journey</h2>
+                <p>
+                    Our platform combines a clean user experience with backend
+                    functionality, allowing students to register, validate
+                    information and manage career interests efficiently.
+                </p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Modern Technologies</h3>
+                    <p>Learn the fundamentals of frontend and backend development using industry-standard tools.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fa-solid fa-server"></i>
+                    <h3>REST API Integration</h3>
+                    <p>Experience real API communication using Express.js GET, POST and DELETE endpoints.</p>
+                </div>
+                <div class="why-card">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <h3>Secure Validation</h3>
+                    <p>Every registration is validated for empty fields, email format and duplicate entries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ======== Registration Section ========= -->
+    <section class="register" id="register">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Registration</span>
+                <h2>Register Your Career Interest</h2>
+                <p>
+                    Complete the form below to register your preferred career
+                    path. Your information will be validated and stored using
+                    the Express.js backend API.
+                </p>
+            </div>
+            <form id="candidateForm">
+                <div class="input-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="input-group">
+                    <label>Career Interest</label>
+                    <select id="career" required>
+                        <option value="">Select Career</option>
+                        <option>Frontend Development</option>
+                        <option>Backend Development</option>
+                        <option>UI / UX Design</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Cyber Security</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn">Register Candidate</button>
+            </form>
+        </div>
+    </section>
+
+<!-- ========= Registered Candidates ========== -->
+    <section id="candidates" class="candidates">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Registered Candidates</span>
+                <h2>Candidate Directory</h2>
+                <p>This data is loaded directly from the backend API.</p>
+            </div>
+            <div id="candidateList" class="candidate-grid"></div>
+        </div>
+    </section>
+
+<!-- ========= Database Integration Section ========= -->
+    <section id="database" class="database-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Database Layer</span>
+                <h2>Cloud Data Persistence with MongoDB Atlas</h2>
+                <p>Your candidate registrations are no longer temporary. The system architecture leverages Mongoose ODM to establish structural connections and persist data securely in the cloud.</p>
+            </div>
+            <div class="db-grid">
+                <div class="db-card">
+                    <i class="fa-solid fa-leaf" style="color: #001e2b;"></i>
+                    <h3>MongoDB Atlas Cloud</h3>
+                    <p>Data is securely routed to a managed distributed database cluster, offering high availability and cloud storage schemas.</p>
+                </div>
+                <div class="db-card">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <h3>Mongoose Data Schemas</h3>
+                    <p>Strict structural object modeling defines required string criteria, auto-timestamps, and email standard requirements on the server side.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ========= API Overview Section ======== -->
+    <section class="api-section" id="api">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Backend Features</span>
+                <h2>REST API Overview</h2>
+            </div>
+            <div class="api-grid">
+                <div class="api-card">
+                    <i class="fa-solid fa-download"></i>
+                    <h3>GET API</h3>
+                    <p>Fetch all registered candidates.</p>
+                    <span>GET /candidates</span>
+                </div>
+                <div class="api-card">
+                    <i class="fa-solid fa-upload"></i>
+                    <h3>POST API</h3>
+                    <p>Register a new candidate.</p>
+                    <span>POST /candidates</span>
+                </div>
+                <div class="api-card">
+                    <i class="fa-solid fa-trash"></i>
+                    <h3>DELETE API</h3>
+                    <p>Remove a candidate using their ID.</p>
+                    <span>DELETE /candidates/:id</span>
+                </div>
+                <div class="api-card">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h3>Validation</h3>
+                    <p>Email validation, duplicate checking and required fields.</p>
+                    <span>Express.js</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ========= Contact Us Section ========== -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-tag">Get in Touch</span>
+                <h2>Contact PathNova Support</h2>
+                <p>Have questions about the registration workflow or API endpoints? Connect with our administration desk.</p>
+            </div>
+            <div class="contact-container">
+                <!-- Left Side: Contact Info -->
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>support@pathnova.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Campus Desk</h4>
+                            <p>Tech Innovation Center, Lab 3</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Side: Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Message</label>
+                            <textarea placeholder="Type your message here..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+<!--========= NEWSLETTER SECTION ========== -->
+<section class="newsletter-section">
+    <div class="newsletter-container">
+        <div class="newsletter-icon">
+            <i class="far fa-paper-plane"></i>
+        </div>
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get the latest career registration insights, backend updates, and platform features delivered straight to your inbox.</p>
+        
+        <form id="newsletterForm" class="newsletter-form">
+            <div class="newsletter-input-box">
+                <input type="email" id="subscriber-email" placeholder="Enter your email address" required>
+                <button type="submit" class="btn-subscribe">Subscribe</button>
+            </div>
+        </form>
+    </div>
+</section>
+
+
+<!--======== MAIN FOOTER SECTION =========-->
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <!-- Brand Column -->
+        <div class="footer-column brand-col">
+            <h3 class="footer-logo"><span class="blue-text">Path</span>Nova</h3>
+            <p>A modern career registration platform demonstrating frontend integration with Express.js REST APIs.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#candidates">Candidates</a></li>
+            </ul>
+        </div>
+
+        <!-- Technologies -->
+        <div class="footer-column">
+            <h4>Technologies</h4>
+            <ul class="footer-links">
+                <li><a href="#">HTML5</a></li>
+                <li><a href="#">CSS3</a></li>
+                <li><a href="#">JavaScript</a></li>
+                <li><a href="#">Express.js</a></li>
+            </ul>
+        </div>
+
+        <!-- Follow Us Column -->
+        <div class="footer-column">
+            <h4>Follow Us</h4>
+            <p style="margin-bottom: 15px;">Stay connected with us on social media for daily updates!</p>
+            <div class="social-icons">
+                <a href="#" target="_blank" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" target="_blank" class="social-icon"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank" class="social-icon"><i class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <p>&copy; 2026 PathNova. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- JavaScript Connection File Link -->
+<script src="script.js"></script>
+
+</body>
+</html>
